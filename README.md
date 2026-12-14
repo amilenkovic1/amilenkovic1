@@ -1,11 +1,10 @@
 
 # Aleksa Milenković
 
-Electrical and Computer Engineering undergraduate at the University of
+I'm an Electrical and Computer Engineering BSc student at the University of
 Belgrade School of Electrical Engineering, specialising in Signals and Systems.
 
-**Research interests:** Machine Learning, Signal
-Processing, Computer Vision and Biomedical Imaging.
+My research interests include machine learning, signal
+processing, computer vision and medical imaging.
 
-Currently exploring machine learning applications in
-computer vision and medical image analysis.
+Here you can find both my personal and university projects.
